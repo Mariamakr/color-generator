@@ -2,7 +2,7 @@ import React from "react";
 import chroma from 'chroma-js';
 import styles from './PaletteDispay.module.css';
 
-interface PaletteDisplayProps{
+export interface PaletteDisplayProps{
     baseColor: string;
 
 }
@@ -31,6 +31,7 @@ const PaletteDispay: React.FC<PaletteDisplayProps> = ({ baseColor }) =>{
         error = e instanceof Error ? e.message: 'Could not generate color. Please ensure that hex code is valid.';
         colors = Array(5).fill('#cccccc')
     }
+
 
     return(
         <div className={styles.paletteContainer}>
